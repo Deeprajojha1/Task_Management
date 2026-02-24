@@ -1,0 +1,173 @@
+.task-card {
+  flex: 1 1 290px;
+  min-width: 260px;
+  background: #ffffff;
+  border-radius: 0.9rem;
+  padding: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  box-shadow: 0 8px 20px rgba(20, 43, 75, 0.08);
+}
+
+.task-card-clickable {
+  cursor: pointer;
+}
+
+.task-card-clickable:focus-visible {
+  outline: 2px solid #2f5fa7;
+  outline-offset: 2px;
+}
+
+.task-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.task-card-top h3 {
+  font-size: 1.02rem;
+  word-break: break-word;
+}
+
+.task-description {
+  font-size: 0.9rem;
+  color: #5b6883;
+  word-break: break-word;
+}
+
+.task-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: #4b5975;
+}
+
+.task-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.tag-priority {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.48rem;
+  border-radius: 0.95rem;
+}
+
+.priority-LOW {
+  background: #edf9f2;
+  color: #0b8453;
+}
+
+.priority-MEDIUM {
+  background: #fff5e8;
+  color: #ca6b0f;
+}
+
+.priority-HIGH {
+  background: #fdeceb;
+  color: #bd2f29;
+}
+
+.task-actions {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.status-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+  font-size: 0.82rem;
+  color: #4d5c78;
+}
+
+.status-block select {
+  border: 1px solid #d7dfec;
+  border-radius: 0.48rem;
+  outline: none;
+  padding: 0.4rem 0.5rem;
+  color: #1f2b45;
+}
+
+.delete-btn {
+  border: none;
+  background: #fceded;
+  color: #c33d3d;
+  border-radius: 0.45rem;
+  padding: 0.44rem 0.55rem;
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  cursor: pointer;
+}
+
+.delete-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.task-card-buttons {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.edit-btn {
+  border: none;
+  background: #e9f0ff;
+  color: #2f5fa7;
+  border-radius: 0.45rem;
+  padding: 0.44rem 0.55rem;
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  gap: 0.28rem;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .task-card {
+    min-width: 100%;
+    padding: 0.85rem;
+    max-height: 72vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .task-card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  .task-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.55rem;
+  }
+
+  .status-block select,
+  .edit-btn,
+  .delete-btn {
+    width: 100%;
+  }
+
+  .task-card-buttons {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    justify-content: center;
+  }
+}

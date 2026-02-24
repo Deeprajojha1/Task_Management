@@ -1,0 +1,127 @@
+.task-details-page {
+  min-height: 100vh;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.task-details-loader-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.task-details-back {
+  border: none;
+  border-radius: 0.5rem;
+  background: #e9f0ff;
+  color: #2f5fa7;
+  padding: 0.52rem 0.75rem;
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.task-details-card {
+  background: #ffffff;
+  border-radius: 0.95rem;
+  box-shadow: 0 10px 24px rgba(20, 43, 75, 0.08);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.task-details-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.task-details-head h1 {
+  font-size: 1.3rem;
+}
+
+.task-details-priority {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.9rem;
+}
+
+.task-details-description {
+  color: #53627d;
+  line-height: 1.5;
+}
+
+.task-details-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: #445571;
+}
+
+.task-details-meta p {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.task-details-status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.task-details-status label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #32435f;
+  font-weight: 600;
+}
+
+.task-details-status select {
+  width: fit-content;
+  min-width: 200px;
+  border: 1px solid #d6deeb;
+  border-radius: 0.55rem;
+  padding: 0.52rem 0.65rem;
+  outline: none;
+}
+
+.task-details-updating {
+  color: #2f5fa7;
+  font-size: 0.88rem;
+}
+
+@media (max-width: 640px) {
+  .task-details-page {
+    padding: 0.75rem;
+  }
+
+  .task-details-card {
+    padding: 0.85rem;
+  }
+
+  .task-details-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-details-head h1 {
+    font-size: 1.1rem;
+  }
+
+  .task-details-status select {
+    width: 100%;
+    min-width: 0;
+  }
+}

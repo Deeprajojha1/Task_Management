@@ -1,0 +1,72 @@
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.form-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  color: #35445f;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.input-wrap {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  border: 1px solid #d7dfec;
+  border-radius: 0.55rem;
+  padding: 0.55rem 0.7rem;
+  color: #5b6a86;
+}
+
+.input-wrap input {
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #1e2b42;
+}
+
+.form-label select {
+  border: 1px solid #d7dfec;
+  border-radius: 0.55rem;
+  outline: none;
+  padding: 0.56rem 0.7rem;
+  color: #1e2b42;
+  background: #fff;
+}
+
+.submit-btn {
+  border: none;
+  background: #2f5fa7;
+  color: #fff;
+  border-radius: 0.55rem;
+  padding: 0.68rem 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 640px) {
+  .login-form {
+    gap: 0.75rem;
+  }
+
+  .form-label {
+    font-size: 0.88rem;
+  }
+
+  .input-wrap,
+  .form-label select,
+  .submit-btn {
+    padding: 0.52rem 0.62rem;
+  }
+}

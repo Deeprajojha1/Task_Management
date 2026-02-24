@@ -1,0 +1,24 @@
+.app-loader-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #f2f6fc, #e8eef8);
+}
+
+.app-loader-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #22314d;
+}
+
+@media (max-width: 640px) {
+  .app-loader-container {
+    padding: 1rem;
+  }
+
+  .app-loader-text {
+    font-size: 0.96rem;
+    text-align: center;
+  }
+}

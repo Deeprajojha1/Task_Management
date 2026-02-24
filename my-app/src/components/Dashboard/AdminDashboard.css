@@ -1,0 +1,228 @@
+.dashboard-page {
+  min-height: 100vh;
+  padding: 96px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.dashboard-topbar {
+  background: #ffffff;
+  border-radius: 0;
+  box-shadow: 0 10px 24px rgba(20, 43, 75, 0.08);
+  padding: 0.95rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.dashboard-title {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #2a3d61;
+}
+
+.dashboard-title h1 {
+  font-size: 1.25rem;
+}
+
+.dashboard-title p {
+  font-size: 0.88rem;
+  color: #556583;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.action-btn {
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.action-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.light-btn {
+  background: #e9f0ff;
+  color: #2f5fa7;
+}
+
+.danger-btn {
+  background: #fdecec;
+  color: #be3939;
+}
+
+.dashboard-content {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  width: 100%;
+  padding: 0 1rem 1rem;
+}
+
+.dashboard-stats-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0 1rem;
+}
+
+.stats-card {
+  flex: 1 1 180px;
+  background: #ffffff;
+  border-radius: 0.85rem;
+  box-shadow: 0 8px 20px rgba(20, 43, 75, 0.07);
+  padding: 0.75rem 0.85rem;
+  min-width: 0;
+}
+
+.stats-card p {
+  color: #5e6f8c;
+  font-size: 0.82rem;
+}
+
+.stats-card h3 {
+  margin-top: 0.28rem;
+  font-size: 1.15rem;
+  color: #1f2d47;
+}
+
+.left-column {
+  flex: 1;
+  min-width: 280px;
+}
+
+.right-column {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  min-width: 0;
+}
+
+.task-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.task-toolbar h3 {
+  font-size: 1rem;
+}
+
+.task-toolbar select {
+  border: 1px solid #d6deeb;
+  border-radius: 0.5rem;
+  outline: none;
+  background: #ffffff;
+  color: #1d2b45;
+  padding: 0.45rem 0.6rem;
+}
+
+.loading-text {
+  font-size: 0.92rem;
+  color: #566685;
+}
+
+@media (max-width: 900px) {
+  .dashboard-content {
+    flex-direction: column;
+  }
+
+  .left-column {
+    min-width: 100%;
+    width: 100%;
+  }
+
+  .right-column {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-page {
+    padding: 0;
+    padding-top: 106px;
+    gap: 0.6rem;
+    min-height: 100dvh;
+    height: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .dashboard-topbar {
+    padding: 0.62rem 0.62rem;
+  }
+
+  .dashboard-title h1 {
+    font-size: 0.95rem;
+    line-height: 1.2;
+  }
+
+  .dashboard-title p {
+    font-size: 0.73rem;
+    line-height: 1.25;
+  }
+
+  .dashboard-actions {
+    width: 100%;
+    justify-content: flex-end;
+    gap: 0.38rem;
+  }
+
+  .action-btn {
+    flex: 0 0 auto;
+    justify-content: center;
+    min-width: 92px;
+    padding: 0.34rem 0.52rem;
+    font-size: 0.72rem;
+    border-radius: 0.38rem;
+    letter-spacing: 0.1px;
+  }
+
+  .task-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .task-toolbar select {
+    width: 100%;
+  }
+
+  .dashboard-content {
+    overflow: visible;
+    padding: 0 0.75rem 0.85rem;
+  }
+
+  .dashboard-stats-grid {
+    gap: 0.6rem;
+    padding: 0 0.75rem;
+  }
+
+  .stats-card {
+    flex-basis: 100%;
+  }
+}

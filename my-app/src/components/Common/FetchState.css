@@ -1,0 +1,30 @@
+.fetch-state-box {
+  width: 100%;
+  min-height: 120px;
+  border-radius: 0.8rem;
+  background: #ffffff;
+  border: 1px solid #dde4ef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: #4f5f7e;
+  padding: 1rem;
+}
+
+.fetch-state-box p {
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.fetch-state-error {
+  border-color: #efc3c3;
+  background: #fff4f4;
+  color: #b53636;
+}
+
+.fetch-state-pending {
+  background: transparent;
+  border-color: transparent;
+}
